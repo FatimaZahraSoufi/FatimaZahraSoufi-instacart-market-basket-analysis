@@ -50,7 +50,7 @@ A cart goes in, and suggestions come out of the rules. For example,
 - Weekday labels in the order-time chart assume 0 = Sunday (undocumented in the dataset)
 
 ## Run it
-1. Download the [Instacart dataset]((https://www.kaggle.com/datasets/yasserh/instacart-online-grocery-basket-analysis-dataset)) from Kaggle.
+1. Download the [Instacart dataset](https://www.kaggle.com/datasets/yasserh/instacart-online-grocery-basket-analysis-dataset) from Kaggle.
 2. Put `orders.csv`, `order_products__prior.csv`, `products.csv`, `aisles.csv` and
    `departments.csv` in `data/raw/`.
 3. Install the libraries: `pip install -r requirements.txt`
